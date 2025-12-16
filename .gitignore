@@ -1,0 +1,97 @@
+# ============================================
+# GITIGNORE PARA APLICACIÓN ELECTRON
+# ============================================
+
+# ===== ARCHIVOS DE ENTORNO Y CREDENCIALES =====
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# ===== NODE_MODULES =====
+node_modules/
+WORKFRONT/node_modules/
+WORKBACKEND/node_modules/
+
+# ===== ARCHIVOS DE BUILD Y DISTRIBUCIÓN =====
+dist/
+build/
+out/
+release/
+*.exe
+*.dmg
+*.zip
+*.tar.gz
+*.msi
+*.AppImage
+
+# ===== CARPETA DE BUILD DEL FRONTEND =====
+WORKFRONT/dist/
+WORKFRONT/build/
+
+# ===== LOGS =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log.*
+
+# ===== ARCHIVOS TEMPORALES =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ===== ELECTRON BUILDER =====
+builder-effective-config.yaml
+*.blockmap
+*.unpacked/
+win-unpacked/
+mac/
+linux-unpacked/
+
+# ===== CERTIFICADOS Y CLAVES =====
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+
+# ===== BASES DE DATOS LOCALES =====
+*.sqlite
+*.sqlite3
+*.db
+
+# ===== ARCHIVOS DE SISTEMA =====
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# ===== COVERAGE Y TESTING =====
+coverage/
+.nyc_output/
+*.lcov
+
+# ===== DEPENDENCIAS OPCIONALES =====
+.npm
+.yarn-integrity
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===== CLAUDE CODE =====
+.claude/
+.claude-settings/
+*.claude
+claude.json
+
+# ===== OTROS =====
+*.bak
+*.tmp
+*.temp
+.cache/
